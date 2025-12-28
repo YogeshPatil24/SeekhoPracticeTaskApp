@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content xmlns:tools="http://schemas.android.com/tools">
+    <include
+        domain="database"
+        path="anime_database" />
+    <exclude
+        domain="sharedpref"
+        path="debug_preferences.xml"
+        tools:ignore="FullBackupContent" />
+</full-backup-content>

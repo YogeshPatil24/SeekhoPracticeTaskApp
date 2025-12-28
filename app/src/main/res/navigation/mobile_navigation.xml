@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/animeListFragment">
+
+    <fragment
+        android:id="@+id/animeListFragment"
+        android:name="com.sampleprsctice.seekhopracticetaskapp.presentation.anime_list.AnimeListFragment"
+        android:label="Top Anime"
+        tools:layout="@layout/fragment_anime_list">
+
+        <action
+            android:id="@+id/action_animeListFragment_to_animeDetailFragment"
+            app:destination="@id/animeDetailFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/animeDetailFragment"
+        android:name="com.sampleprsctice.seekhopracticetaskapp.presentation.anime_detail.AnimeDetailFragment"
+        android:label="Anime Details"
+        tools:layout="@layout/fragment_anime_detail">
+
+        <argument
+            android:name="malId"
+            app:argType="integer" />
+
+    </fragment>
+
+</navigation>

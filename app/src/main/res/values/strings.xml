@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">SeekhoPracticeTaskApp</string>
+    <string name="retry">Retry</string>
+    <string name="error_loading">Error loading data</string>
+    <string name="genres">Genres</string>
+    <string name="studios">Studios</string>
+    <string name="producers">Producers</string>
+    <string name="synopsis">Synopsis</string>
+    <string name="error">Error</string>
+    <string name="anime_poster">Anime Poster</string>
+</resources>
