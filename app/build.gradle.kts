@@ -10,7 +10,11 @@ plugins {
 android {
     namespace = "com.emotionsbasedai.seekhopracticetaskapp"
     compileSdk = 36
-
+    buildFeatures {
+        viewBinding = true
+        dataBinding = true
+        buildConfig = true
+    }
     defaultConfig {
         applicationId = "com.emotionsbasedai.seekhopracticetaskapp"
         minSdk = 24
@@ -19,6 +23,11 @@ android {
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        buildConfigField(
+            "String",
+            "BASE_URL",
+            "\"https://api.jikan.moe/\""
+        )
     }
 
     buildTypes {
@@ -28,16 +37,14 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
+
         }
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_21
         targetCompatibility = JavaVersion.VERSION_21
     }
-    buildFeatures {
-        viewBinding = true
-        dataBinding = true
-    }
+
 }
 
 dependencies {

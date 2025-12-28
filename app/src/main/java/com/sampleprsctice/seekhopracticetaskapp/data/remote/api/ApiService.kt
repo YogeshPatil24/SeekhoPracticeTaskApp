@@ -1,5 +1,6 @@
 package com.sampleprsctice.seekhopracticetaskapp.data.remote.api
 
+import com.emotionsbasedai.seekhopracticetaskapp.BuildConfig
 import com.sampleprsctice.seekhopracticetaskapp.data.remote.dto.AnimeDto
 import com.sampleprsctice.seekhopracticetaskapp.data.remote.dto.AnimeResponseDto
 import retrofit2.Response
@@ -14,6 +15,6 @@ interface ApiService {
     suspend fun getAnimeById(@Path("id") id: Int): Response<AnimeDto>
 
     companion object {
-        const val BASE_URL = "https://api.jikan.moe/"
+        const val BASE_URL = BuildConfig.BASE_URL
     }
 }
